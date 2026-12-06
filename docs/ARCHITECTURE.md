@@ -30,7 +30,7 @@ Dependency resolution selected stable SDK-compatible releases: Riverpod 3.3.2, G
 
 This is environment selection, not native Android/iOS flavors. Add flavors only when native IDs, entitlements, signing or distribution actually differ. Generated development package IDs remain provisional.
 
-Only welcome and preferences routes exist. Unknown routes show localized recovery. No fake login, protected content or role guard is added without a real session feature. Future session gates must model the verified forced-password and payment-only backend states before ordinary role navigation. Current navigation is a foundation, not universal-link configuration.
+Routing is one `GoRouter` whose redirect is the pure function `sessionRedirect(session, location)`: restoring/failed → splash, signed out → login/forgot-password, `must_change_password` → new password, payment-only or non-student → restricted, learner → a `StatefulShellRoute` with Home, Courses, Notifications and Account branches (bottom bar below 600dp, navigation rail above). Lessons are pushed on the root navigator so they cover the bar. Unknown routes show localized recovery. Navigation is not universal-link configuration.
 
 ## State and persistence
 
@@ -44,13 +44,13 @@ The injected Dio client supplies the configured `/api/` origin, locale and secur
 
 `AppFailure` is transport-independent and has a kind, optional HTTP status/machine code, immutable field errors and optional numeric retry delay. Shared presentation translates kinds. There is no response-envelope assumption; feature repositories must parse the actual handler's payload. No backend endpoint is called by the foundation screens.
 
-No global 401 logout or session-clearing behavior is implemented yet: authentication must coordinate token revision, in-flight requests, storage cleanup and navigation as one feature. Avoid clearing a newly issued session in response to a stale request from an old session.
+401 handling: the client records which token each request carried and reports it on a 401; `SessionController.handleUnauthorized` clears storage and state only if that token is still current, so a stale request from an old session never ends a new one. User-scoped providers depend on `sessionUserIdProvider` and are discarded on sign-out or account switch.
 
 ## Design and platform boundaries
 
 Colors, spacing, sizing and width limits are centralized. All Dart UI strings are generated from English/Arabic ARB resources. Flutter provides directionality and system-theme behavior. Layouts use safe areas, scrolling and reading-width constraints rather than restricting text scale. Existing theme-specific logos are reused without editing the source assets.
 
-Font bundling, full screen design, loading skeletons for actual content feeds, product animations, authentication UI and other LMS features remain later work. Foundation shared widgets provide loading and status/retry presentation without placeholder business data.
+Content screens use skeleton placeholders while loading and keep showing data during pull-to-refresh. Motion is limited to short implicit animations and honors the platform reduce-motion setting (`AppMotion.of`). Lesson content blocks pick their own text direction from their content, so Arabic lessons stay RTL inside the English UI; code, formulas and media controls are always LTR. Font bundling remains later work. Foundation shared widgets provide loading and status/retry presentation without placeholder business data.
 
 Android has Internet permission, backup disabled and API 23 minimum. iOS has version 13 minimum and a runner keychain entitlement. No transport security exception is added globally. A development HTTP URL still needs an appropriate platform-local development policy if used on a device; this phase does not weaken release transport policy. Store IDs/signing, native link association and final launcher artwork remain explicit release tasks.
 
@@ -59,3 +59,7 @@ Android has Internet permission, backup disabled and API 23 minimum. iOS has ver
 Unit tests exercise configuration/security/error mapping, local persistence, secure storage lifecycle, controller save failure and concurrent write suppression. Widget tests exercise navigation, explicit retry, unknown routes, RTL, theme changes and readable phone/tablet layouts at enlarged text. The device integration test exercises real native plugins and state restoration across a fresh app scope without backend calls.
 
 See [phase verification](FOUNDATION_IMPLEMENTATION.md) for actual results and environmental limits. This architecture does not assert that the complete LMS is implemented or production-ready.
+
+## Exams
+
+The server owns timing and grading. The app counts down from the draft's `secondsLeft` on a monotonic stopwatch (`clock.stopwatch()`, so tests use fake time), and re-syncs it on every draft save. That way a wrong phone clock can't add or remove time. Answers autosave 1.5 s after a change, on navigation, and when the app is paused, with at most one save in flight. A failed save shows a banner and is retried. The server grades an expired draft from its last saved answers, which is why saving often matters. Submit is idempotent per `draft_id`, so retrying after a network error can't create a second attempt. Correct answers only come back in a submitted result, and only when the teacher allows review.

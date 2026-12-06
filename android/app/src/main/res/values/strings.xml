@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">TIBYAN</string>
+    <string name="notification_channel_id" translatable="false">tibyan_general</string>
+    <string name="notification_channel_name">Learning updates</string>
 </resources>

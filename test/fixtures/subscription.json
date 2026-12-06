@@ -1,0 +1,32 @@
+{
+  "data": {
+    "state": "active",
+    "current": {
+      "id": 7,
+      "status": "active",
+      "plan": {"id": 2, "code": "semester", "nameAr": "الخطة الفصلية", "nameEn": "Semester plan", "period": "semester", "price": 450, "currency": "EGP"},
+      "grade": {"code": "g10", "nameAr": "الصف الأول الثانوي", "nameEn": "Grade 10"},
+      "academicYear": {"code": "2026-2027", "nameAr": "2026-2027", "nameEn": "2026-2027"},
+      "semesters": [{"code": "t1", "nameAr": "الفصل الأول", "nameEn": "First semester"}],
+      "startsAt": "2026-09-01T00:00:00.000000Z",
+      "endsAt": "2027-01-31T00:00:00.000000Z"
+    },
+    "upcoming": null,
+    "pendingOrder": {
+      "id": "ORD-9F2K",
+      "status": "needs_information",
+      "submissionStatus": "rejected",
+      "reviewNote": "The receipt is unreadable.",
+      "plan": {"id": 2, "code": "semester", "nameAr": "الخطة الفصلية", "nameEn": "Semester plan", "period": "semester"},
+      "originalAmount": 500,
+      "discountAmount": 50,
+      "amount": 450,
+      "currency": "EGP",
+      "paymentMethod": "instapay",
+      "createdAt": "2026-12-01T10:00:00.000000Z",
+      "submittedAt": "2026-12-01T10:05:00.000000Z"
+    },
+    "history": [],
+    "availableActions": {"canViewCourses": true, "canRenew": false}
+  }
+}

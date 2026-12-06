@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">تِبيان</string>
+    <string name="notification_channel_name">تحديثات التعلم</string>
 </resources>

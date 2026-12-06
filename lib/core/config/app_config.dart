@@ -2,7 +2,11 @@ enum AppEnvironment { development, staging, production }
 
 /// Public build configuration. Dart defines must never contain secrets.
 final class AppConfig {
-  const AppConfig._({required this.environment, required this.apiBaseUri});
+  const AppConfig._({
+    required this.environment,
+    required this.apiBaseUri,
+    this.websiteUri,
+  });
 
   factory AppConfig.fromEnvironment() => AppConfig.parse(
     environment: const String.fromEnvironment(
@@ -12,11 +16,13 @@ final class AppConfig {
           : 'development',
     ),
     apiBaseUrl: const String.fromEnvironment('API_BASE_URL'),
+    websiteUrl: const String.fromEnvironment('WEBSITE_URL'),
   );
 
   factory AppConfig.parse({
     required String environment,
     required String apiBaseUrl,
+    String websiteUrl = '',
   }) {
     final environments = AppEnvironment.values.where(
       (value) => value.name == environment,
@@ -25,6 +31,7 @@ final class AppConfig {
       throw const ConfigurationException('Unsupported APP_ENV.');
     }
     final selected = environments.single;
+    final website = _parseWebsite(websiteUrl.trim(), selected);
     final value = apiBaseUrl.trim();
     if (value.isEmpty) {
       if (selected != AppEnvironment.development) {
@@ -32,7 +39,11 @@ final class AppConfig {
           'API_BASE_URL is required for staging and production.',
         );
       }
-      return AppConfig._(environment: selected, apiBaseUri: null);
+      return AppConfig._(
+        environment: selected,
+        apiBaseUri: null,
+        websiteUri: website,
+      );
     }
     final uri = Uri.tryParse(value);
     if (uri == null ||
@@ -57,11 +68,36 @@ final class AppConfig {
       apiBaseUri: uri.replace(
         path: uri.path.endsWith('/') ? uri.path : '${uri.path}/',
       ),
+      websiteUri: website,
     );
+  }
+
+  /// Optional: registration and payments live on the website; without it the
+  /// app names the website but shows no link.
+  static Uri? _parseWebsite(String value, AppEnvironment environment) {
+    if (value.isEmpty) return null;
+    final uri = Uri.tryParse(value);
+    if (uri == null ||
+        !uri.hasAuthority ||
+        uri.host.isEmpty ||
+        !{'http', 'https'}.contains(uri.scheme) ||
+        uri.userInfo.isNotEmpty ||
+        uri.hasQuery ||
+        uri.hasFragment ||
+        (environment != AppEnvironment.development && uri.scheme != 'https')) {
+      throw const ConfigurationException(
+        'WEBSITE_URL must be an absolute HTTPS origin.',
+      );
+    }
+    return uri;
   }
 
   final AppEnvironment environment;
   final Uri? apiBaseUri;
+  final Uri? websiteUri;
+
+  /// A website page such as `register`, or null when no website is set.
+  Uri? websitePage(String path) => websiteUri?.resolve(path);
 
   Uri get requiredApiBaseUri =>
       apiBaseUri ??

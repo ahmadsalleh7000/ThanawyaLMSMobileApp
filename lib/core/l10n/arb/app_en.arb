@@ -1,11 +1,7 @@
 {
   "@@locale": "en",
   "appName": "TIBYAN",
-  "welcomeTitle": "Welcome to Tibyan",
-  "welcomeMessage": "An organized space for your learning journey.",
-  "makeItYours": "Make yourself at home",
   "preferencesDescription": "Choose the language and appearance that suit you.",
-  "openPreferences": "Personalize your experience",
   "settingsTitle": "Preferences",
   "appearanceTitle": "Appearance",
   "languageTitle": "Language",
@@ -29,9 +25,769 @@
   "conflictError": "This information has changed. Please refresh and try again.",
   "expiredError": "This item has expired or is no longer available.",
   "validationError": "Check the information you entered and try again.",
-  "fileTooLarge": "The file is too large. Please choose a smaller file.",
+  "fileTooLarge": "That file is larger than 10 MB.",
   "rateLimitError": "Please wait a moment before trying again.",
   "serviceError": "The service is temporarily unavailable. Please try again later.",
   "requestCancelled": "The request was cancelled.",
-  "genericError": "Something went wrong. Please try again."
+  "genericError": "Something went wrong. Please try again.",
+  "homeTab": "Home",
+  "coursesTab": "Courses",
+  "notificationsTab": "Notifications",
+  "accountTab": "Account",
+  "loginTitle": "Welcome back",
+  "loginSubtitle": "Sign in to continue your learning journey.",
+  "identityLabel": "Email or phone number",
+  "identityHint": "name@example.com or 01xxxxxxxxx",
+  "passwordLabel": "Password",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "forgotPassword": "Forgot password?",
+  "signIn": "Sign in",
+  "signOut": "Sign out",
+  "registrationOnWebsite": "New student? Registration and subscriptions are completed on the TIBYAN website.",
+  "requiredField": "This field is required.",
+  "invalidEmail": "Enter a valid email address.",
+  "retryAfterSeconds": "You can try again in {seconds} seconds.",
+  "@retryAfterSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "resetTitle": "Reset your password",
+  "resetSubtitle": "We’ll email you a link to choose a new password.",
+  "emailLabel": "Email",
+  "sendResetLink": "Send reset link",
+  "resendLink": "Send again",
+  "resetSent": "If an account exists for this email, a reset link is on its way. Check your inbox.",
+  "backToSignIn": "Back to sign in",
+  "newPasswordTitle": "Create a new password",
+  "newPasswordSubtitle": "Your account uses a temporary password. Choose a new one to continue.",
+  "newPasswordLabel": "New password",
+  "confirmPasswordLabel": "Confirm new password",
+  "passwordTooShort": "Use at least {count} characters.",
+  "@passwordTooShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "passwordsDontMatch": "Passwords don’t match.",
+  "savePassword": "Save password",
+  "reviewPendingTitle": "Your registration is under review",
+  "reviewPendingMessage": "We’re reviewing your registration and payment. You can follow its status or contact support on the TIBYAN website.",
+  "webOnlyRoleTitle": "Use the website for this account",
+  "webOnlyRoleMessage": "The mobile app currently supports student accounts. Parents and teachers can use every feature on the TIBYAN website.",
+  "notConfiguredMessage": "This build isn’t connected to a server yet. Run it with an API_BASE_URL configuration.",
+  "loadErrorTitle": "We couldn’t load this",
+  "openLinkError": "We couldn’t open this link.",
+  "signOutConfirmTitle": "Sign out?",
+  "signOutConfirmMessage": "You’ll need your password to sign in again on this device.",
+  "cancel": "Cancel",
+  "studentRole": "Student",
+  "goodMorning": "Good morning",
+  "goodAfternoon": "Good afternoon",
+  "goodEvening": "Good evening",
+  "greetingWithName": "{greeting}, {name}",
+  "@greetingWithName": {
+    "placeholders": {
+      "greeting": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeSubtitle": "Small steps every day add up to big results.",
+  "streakDays": "{count, plural, =0{No streak yet} =1{1-day streak} other{{count}-day streak}}",
+  "@streakDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonsDone": "{count, plural, =1{1 lesson done} other{{count} lessons done}}",
+  "@lessonsDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "certificates": "{count, plural, =1{1 certificate} other{{count} certificates}}",
+  "@certificates": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "continueLearningTitle": "Continue learning",
+  "noEnrollmentsTitle": "Start your first course",
+  "noEnrollmentsMessage": "Explore the catalog and pick a course to begin.",
+  "browseCourses": "Browse courses",
+  "resume": "Resume",
+  "upNext": "Up next: {lesson}",
+  "@upNext": {
+    "placeholders": {
+      "lesson": {
+        "type": "String"
+      }
+    }
+  },
+  "courseFinished": "Course completed — great work!",
+  "lessonsProgress": "{done} of {total} lessons",
+  "@lessonsProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "thisWeek": "This week",
+  "weeklySummary": "{count, plural, =0{No lessons yet · {time}} =1{1 lesson · {time}} other{{count} lessons · {time}}}",
+  "@weeklySummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "searchCourses": "Search courses",
+  "clearSearch": "Clear search",
+  "filterAll": "All",
+  "filterMine": "My courses",
+  "filterFree": "Free",
+  "courseResults": "{count, plural, =0{No courses} =1{1 course} other{{count} courses}}",
+  "@courseResults": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noCoursesTitle": "No matching courses",
+  "noCoursesMessage": "Try a different search or filter.",
+  "enrolledBadge": "Enrolled",
+  "freeBadge": "Free",
+  "previewBadge": "Preview",
+  "lessonCount": "{count, plural, =1{1 lesson} other{{count} lessons}}",
+  "@lessonCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "minutesShort": "{minutes} min",
+  "@minutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursMinutesShort": "{hours} h {minutes} min",
+  "@hoursMinutesShort": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "progressPercent": "{percent}% complete",
+  "@progressPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "byInstructor": "By {name}",
+  "@byInstructor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutCourse": "About this course",
+  "curriculum": "Curriculum",
+  "startLearning": "Start learning",
+  "continueLearning": "Continue learning",
+  "reviewCourse": "Review course",
+  "enrollFree": "Enroll for free",
+  "enrolledSuccess": "You’re enrolled. Enjoy the course!",
+  "subscriptionRequired": "This course is included in TIBYAN subscriptions. Subscribe on the TIBYAN website, then come back here to learn.",
+  "lessonLocked": "This lesson isn’t available yet. Finish the earlier steps or wait for its release date.",
+  "lessonLockedShort": "Locked",
+  "lessonNeedsAccess": "Enroll in this course to open this lesson.",
+  "lessonCompleted": "Completed",
+  "lessonUnavailableTitle": "Lesson unavailable",
+  "markComplete": "Mark as complete",
+  "nextLesson": "Next lesson",
+  "previousLesson": "Previous lesson",
+  "lessonDone": "Lesson completed. Keep going!",
+  "milestoneReached": "Milestone unlocked! Lesson completed.",
+  "lessonFiles": "Lesson files",
+  "externalVideo": "This lesson’s video plays on an external site.",
+  "watchVideo": "Watch video",
+  "confirmWatched": "I watched it",
+  "videoConfirmed": "Watched",
+  "videoError": "The video couldn’t be played. Check your connection and reopen the lesson.",
+  "play": "Play",
+  "pause": "Pause",
+  "videoPosition": "Video position {position} of {duration}",
+  "@videoPosition": {
+    "placeholders": {
+      "position": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "expectedOutput": "Expected output",
+  "showAnswer": "Show answer",
+  "fieldProblem": "Problem",
+  "fieldThinking": "How to think about it",
+  "fieldSolution": "Solution",
+  "fieldExplanation": "Explanation",
+  "fieldKeyLesson": "Key takeaway",
+  "fieldLogic": "Logic",
+  "fieldTryIt": "Try it yourself",
+  "fieldMistake": "Common mistake",
+  "fieldCorrection": "Correction",
+  "markAllRead": "Mark all read",
+  "unread": "Unread",
+  "unreadCount": "{count, plural, =1{1 unread notification} other{{count} unread notifications}}",
+  "@unreadCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noNotificationsTitle": "You’re all caught up",
+  "noNotificationsMessage": "New announcements and updates will appear here.",
+  "subscriptionTitle": "Subscription",
+  "subscriptionTileSubtitle": "Your plan, dates and payment review",
+  "subscriptionCurrent": "Current period",
+  "subscriptionNext": "Next period",
+  "subscriptionActiveTitle": "Your subscription is active",
+  "subscriptionActiveMessage": "All courses in your plan are open to you.",
+  "subscriptionUpcomingTitle": "Your subscription starts soon",
+  "subscriptionUpcomingMessage": "Your courses open on the start date below.",
+  "subscriptionPendingReviewTitle": "Payment under review",
+  "subscriptionPendingReviewMessage": "We received your payment details and will confirm them shortly.",
+  "subscriptionPendingPaymentTitle": "Waiting for your payment",
+  "subscriptionPendingPaymentMessage": "Finish paying on the TIBYAN website to open your courses.",
+  "subscriptionRejectedTitle": "We need more information",
+  "subscriptionRejectedMessage": "Your payment couldn’t be confirmed. Read the note below and resubmit on the website.",
+  "subscriptionExpiredTitle": "Your subscription has ended",
+  "subscriptionExpiredMessage": "Renew on the TIBYAN website to keep learning.",
+  "subscriptionNoneTitle": "No subscription yet",
+  "subscriptionNoneMessage": "Subscribe on the TIBYAN website to open the courses of your grade.",
+  "subscriptionValidUntil": "Valid until {date}",
+  "@subscriptionValidUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "subscriptionStartsOn": "Starts on {date}",
+  "@subscriptionStartsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "subscriptionDaysLeft": "{count, plural, =0{Ends today} =1{1 day left} other{{count} days left}}",
+  "@subscriptionDaysLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "subscriptionPaymentAmount": "Payment amount",
+  "subscriptionReviewNote": "Note from our team",
+  "manageOnWebsite": "Manage on the website",
+  "paymentsOnWebsiteNote": "Payments and renewals are completed securely on the TIBYAN website.",
+  "registerOnWebsite": "Register on the website",
+  "profileTitle": "Profile",
+  "profileTileSubtitle": "Name and email",
+  "fullNameLabel": "Full name",
+  "nameTooShort": "Enter at least 2 characters.",
+  "emailChangeHint": "Changing it requires verifying the new address.",
+  "saveChanges": "Save changes",
+  "profileSaved": "Profile saved.",
+  "emailNotVerified": "Your email isn’t verified yet",
+  "emailNotVerifiedMessage": "Open the link we sent to {email} to confirm it.",
+  "@emailNotVerifiedMessage": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "resendVerification": "Resend link",
+  "verificationSent": "Verification link sent. Check your inbox.",
+  "changePasswordTitle": "Change password",
+  "changePasswordSubtitle": "For your security, your other devices will be signed out.",
+  "currentPasswordLabel": "Current password",
+  "passwordChanged": "Password changed. Your other devices were signed out.",
+  "deleteAccountTitle": "Delete account",
+  "deleteAccountSubtitle": "Request permanent deletion of your account",
+  "deleteAccountIntro": "Your request starts a cooling-off period, and you can cancel it until the scheduled date. After that, your profile, learning progress and messages are erased. Invoices and payment records are kept only as long as the law requires.",
+  "deleteReasonLabel": "Reason (optional)",
+  "deleteAccountButton": "Request deletion",
+  "deleteConfirmTitle": "Delete your account?",
+  "deleteConfirmMessage": "When the cooling-off period ends, your account and learning data are erased and can’t be restored.",
+  "deletionScheduled": "Deletion scheduled for {date}",
+  "@deletionScheduled": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "deletionScheduledMessage": "You can keep using TIBYAN until then.",
+  "cancelDeletion": "Cancel deletion request",
+  "deletionCancelled": "Deletion request cancelled.",
+  "addBookmark": "Save lesson",
+  "removeBookmark": "Remove from saved",
+  "bookmarkAdded": "Lesson saved.",
+  "bookmarkRemoved": "Removed from saved lessons.",
+  "addNote": "Add a note",
+  "editNote": "Edit your note",
+  "myNote": "My note",
+  "noteHint": "Write what you want to remember…",
+  "saveNote": "Save note",
+  "noteSaved": "Note saved.",
+  "transcript": "Transcript",
+  "captionsOn": "Show captions",
+  "captionsOff": "Hide captions",
+  "savedLessons": "Saved lessons",
+  "certificatesTitle": "Certificates",
+  "certificatesSubtitle": "Courses you’ve completed",
+  "noCertificatesTitle": "No certificates yet",
+  "noCertificatesMessage": "Finish every lesson of a course and pass its exam to earn its certificate.",
+  "certificateIssued": "Issued on {date}",
+  "@certificateIssued": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "certificateId": "Certificate ID",
+  "copyCertificateId": "Copy certificate ID",
+  "copied": "Copied.",
+  "verifyCertificate": "Verify online",
+  "certificateEarned": "You earned this course’s certificate",
+  "viewCertificates": "View certificates",
+  "learningPaths": "Learning paths by grade",
+  "pathStep": "Step {number}",
+  "@pathStep": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "assessmentsTab": "Exams",
+  "filterExams": "Course exams",
+  "filterQuizzes": "Practice quizzes",
+  "noAssessmentsTitle": "Nothing to solve yet",
+  "noAssessmentsMessage": "Exams and practice quizzes from your courses appear here.",
+  "courseExam": "Course exam",
+  "practiceQuiz": "Practice quiz",
+  "statusPassed": "Passed",
+  "statusInProgress": "In progress",
+  "statusNeedsReview": "Try again",
+  "statusNotStarted": "Not started",
+  "questionCount": "{count, plural, =1{1 question} other{{count} questions}}",
+  "@questionCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "passingScore": "Pass mark {score}%",
+  "@passingScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "bestScore": "Best {score}%",
+  "@bestScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "dueOn": "Due {date}",
+  "@dueOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "attemptsLeft": "{count, plural, =0{No attempts left} =1{1 attempt left} other{{count} attempts left}}",
+  "@attemptsLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sequentialNote": "Questions are answered in order; you can’t go back.",
+  "noQuestions": "This exam has no questions yet.",
+  "blockedAttemptLimit": "You’ve used all your attempts.",
+  "blockedAlreadyPassed": "You already passed; retakes are closed.",
+  "blockedRetryAt": "You can try again on {date}.",
+  "@blockedRetryAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "blockedUpcoming": "This isn’t open yet.",
+  "blockedClosed": "This has closed.",
+  "blockedGeneric": "You can’t start this right now.",
+  "startExam": "Start",
+  "resumeExam": "Resume where you left off",
+  "timerStartsNote": "The timer starts when you press Start and keeps running if you leave.",
+  "previousAttempts": "Previous attempts",
+  "scorePercent": "{score}%",
+  "@scorePercent": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "timeLeftAnnouncement": "Time left: {time}",
+  "@timeLeftAnnouncement": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "questionOf": "Question {current} of {total}",
+  "@questionOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "goToQuestion": "Go to question {number}",
+  "@goToQuestion": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "answersNotSaved": "Your latest answers aren’t saved yet. They’ll still be sent when you submit.",
+  "previousQuestion": "Previous question",
+  "nextQuestion": "Next",
+  "finish": "Finish",
+  "submitAnswers": "Submit",
+  "submitConfirmTitle": "Submit your answers?",
+  "submitConfirmMessage": "You can’t change them after submitting.",
+  "submitUnanswered": "{count, plural, =1{1 question is unanswered.} other{{count} questions are unanswered.}} You can’t change answers after submitting.",
+  "@submitUnanswered": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "keepWorking": "Keep working",
+  "leave": "Leave",
+  "leaveExamTitle": "Leave the exam?",
+  "leaveExamMessage": "Your answers are saved. You can resume later.",
+  "leaveTimedExamMessage": "Your answers are saved, but the timer keeps running. Unsubmitted answers are graded when time runs out.",
+  "timeUpSubmitted": "Time’s up. Your answers were submitted.",
+  "selectAllThatApply": "Select all that apply.",
+  "yourAnswer": "Your answer",
+  "examPassed": "You passed!",
+  "examNotPassed": "Not passed this time",
+  "correctOfTotal": "{correct} of {total} correct",
+  "@correctOfTotal": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tryAgain": "Try again",
+  "reviewAnswers": "Review your answers",
+  "reviewHidden": "Your teacher hasn’t released the correct answers for this one.",
+  "questionNumber": "Question {number}",
+  "@questionNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "yourAnswerIs": "Your answer: {answer}",
+  "@yourAnswerIs": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "correctAnswerIs": "Correct answer: {answer}",
+  "@correctAnswerIs": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "notAnswered": "Not answered",
+  "correct": "Correct",
+  "incorrect": "Incorrect",
+  "practiceTitle": "Practice",
+  "examsAndQuizzes": "Exams & quizzes",
+  "assignmentsTitle": "Assignments",
+  "assignmentTitle": "Assignment",
+  "noAssignmentsTitle": "No assignments yet",
+  "noAssignmentsMessage": "Assignments from your lessons appear here.",
+  "assignmentGraded": "Graded",
+  "assignmentSubmitted": "Submitted",
+  "assignmentLate": "Submitted late",
+  "assignmentReturned": "Returned for revision",
+  "assignmentOverdue": "Overdue",
+  "assignmentReady": "To do",
+  "assignmentScore": "Score {score}",
+  "@assignmentScore": {
+    "placeholders": {
+      "score": {
+        "type": "String"
+      }
+    }
+  },
+  "yourSubmission": "Your submission",
+  "submittedOn": "Submitted {date}",
+  "@submittedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "teacherFeedback": "Teacher feedback",
+  "attachFile": "Attach a file",
+  "replaceFile": "Replace the attached file",
+  "fileRules": "PDF, Word, TXT or ZIP, up to 10 MB.",
+  "assignmentEmpty": "Write an answer or attach a file.",
+  "assignmentSent": "Your work was submitted.",
+  "submitAssignment": "Submit work",
+  "resubmitAssignment": "Submit again",
+  "gradedLocked": "Graded work can’t be changed. Ask your teacher to return it if you need to revise it.",
+  "lessonQuestions": "Questions",
+  "courseDiscussion": "Course discussion",
+  "noCommentsTitle": "No posts yet",
+  "noCommentsMessage": "Be the first to ask or share something.",
+  "commentsClosed": "Questions are closed for this lesson.",
+  "askQuestionHint": "Ask a question about this lesson",
+  "writePostHint": "Write to your classmates and teachers",
+  "send": "Send",
+  "reply": "Reply",
+  "editComment": "Edit",
+  "delete": "Delete",
+  "deleteCommentTitle": "Delete this post?",
+  "reportComment": "Report",
+  "reportSent": "Thanks. A moderator will review it.",
+  "reportHarassment": "Harassment",
+  "reportInappropriate": "Inappropriate content",
+  "reportSpam": "Spam",
+  "reportPrivacy": "Shares private information",
+  "reportOther": "Something else",
+  "teacherBadge": "Teacher",
+  "edited": "edited",
+  "moreActions": "More actions",
+  "reviewsTitle": "Reviews",
+  "noReviewsYet": "No reviews yet",
+  "reviewCount": "{count, plural, =1{1 review} other{{count} reviews}}",
+  "@reviewCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ratingLabel": "Rated {rating} out of 5",
+  "@ratingLabel": {
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      }
+    }
+  },
+  "rateStars": "{count, plural, =1{1 star} other{{count} stars}}",
+  "@rateStars": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "loadMore": "Load more",
+  "writeReview": "Rate this course",
+  "yourReview": "Your review",
+  "reviewApproved": "Published",
+  "reviewRejected": "Not published",
+  "reviewPending": "Waiting for moderation",
+  "editReview": "Edit review",
+  "reviewComment": "What did you think? (at least 10 characters)",
+  "reviewModerationNote": "Reviews appear after a moderator approves them.",
+  "submitReview": "Submit review",
+  "reviewInvalid": "Choose a rating and write at least 10 characters.",
+  "reviewSent": "Review sent for moderation.",
+  "reviewDeleted": "Review deleted.",
+  "discussionTile": "Questions and discussion",
+  "save": "Save",
+  "myPlan": "My plan",
+  "myPlanSubtitle": "Weekly goal, what’s next, deadlines and live sessions",
+  "todayTasks": "Next up",
+  "todayTasksEmpty": "You’re all caught up.",
+  "upcoming": "Coming up",
+  "upcomingEmpty": "Nothing scheduled.",
+  "weakTopics": "Topics to review",
+  "weakTopicsHint": "Based on questions you missed in course exams.",
+  "mistakes": "{count, plural, =1{1 mistake} other{{count} mistakes}}",
+  "@mistakes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "weeklyGoal": "This week",
+  "weeklyGoalProgress": "{done} of {target}",
+  "@weeklyGoalProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "eventRecording": "Recording",
+  "eventLive": "Live session",
+  "eventAssignmentDue": "Assignment due",
+  "eventExamDue": "Exam due",
+  "eventLessonOpens": "Lesson opens",
+  "eventAnnouncement": "Announcement",
+  "myGoals": "My goals",
+  "goalsEmpty": "Set a goal to keep yourself on track.",
+  "addGoal": "Add goal",
+  "deleteGoal": "Delete goal",
+  "goalProgressUp": "Add one",
+  "goalTitle": "Name (optional)",
+  "goalUnit": "Measure in",
+  "goalLessons": "Lessons",
+  "goalCourses": "Courses",
+  "goalHours": "Hours",
+  "goalDays": "Study days",
+  "goalTarget": "Target: {count}",
+  "@goalTarget": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "supportTitle": "Help & support",
+  "supportSubtitle": "Ask the TIBYAN team for help",
+  "newTicket": "New request",
+  "noTicketsTitle": "No requests yet",
+  "noTicketsMessage": "If something isn’t working, send us a request.",
+  "ticketOpen": "Open",
+  "ticketWaiting": "Waiting for you",
+  "ticketResolved": "Resolved",
+  "ticketClosed": "Closed",
+  "ticketClosedNote": "This request is closed. Start a new one if you still need help.",
+  "categoryTechnical": "Technical problem",
+  "categoryPayment": "Payment",
+  "categoryCourse": "Course content",
+  "categoryAccount": "Account",
+  "categoryOther": "Other",
+  "ticketSubject": "Subject",
+  "ticketCategory": "Topic",
+  "ticketMessage": "Describe the problem",
+  "ticketUrgent": "It’s urgent",
+  "attachScreenshot": "Attach a screenshot",
+  "imageTooLarge": "Images must be 5 MB or smaller.",
+  "minCharacters": "{count, plural, other{At least {count} characters.}}",
+  "@minCharacters": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "writeReply": "Write a reply",
+  "you": "You",
+  "notificationSettings": "Notification settings",
+  "prefCourseUpdates": "Course updates",
+  "prefCourseUpdatesHint": "New lessons, grades and replies",
+  "prefReminders": "Study reminders",
+  "prefRemindersHint": "A daily nudge when you haven’t studied",
+  "prefReminderTime": "Reminder time",
+  "prefPayments": "Payment updates",
+  "prefQuietHours": "Quiet hours",
+  "prefQuietHoursHint": "No push notifications during these hours",
+  "prefQuietFrom": "From",
+  "prefQuietTo": "Until",
+  "prefTimezoneNote": "Times are in Cairo time.",
+  "hoursShort": "{hours} h",
+  "@hoursShort": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "newNotification": "You have a new notification",
+  "open": "Open"
 }

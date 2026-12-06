@@ -1,0 +1,74 @@
+{
+ "data": {
+  "goals": [],
+  "weeklyMinutes": 0,
+  "weeklyActivity": [
+   {
+    "date": "2026-11-29",
+    "completedLessons": 0
+   },
+   {
+    "date": "2026-11-30",
+    "completedLessons": 0
+   },
+   {
+    "date": "2026-12-01",
+    "completedLessons": 0
+   },
+   {
+    "date": "2026-12-02",
+    "completedLessons": 0
+   },
+   {
+    "date": "2026-12-03",
+    "completedLessons": 0
+   },
+   {
+    "date": "2026-12-04",
+    "completedLessons": 0
+   },
+   {
+    "date": "2026-12-05",
+    "completedLessons": 0
+   }
+  ],
+  "studyMinutes": 0,
+  "completedLessons": 0,
+  "passedAssessments": 0,
+  "certificateCount": 0,
+  "currentStreak": 0,
+  "bestAssessmentScore": 0,
+  "achievements": [
+   {
+    "key": "first_lesson",
+    "progress": 0,
+    "target": 1,
+    "earned": false
+   },
+   {
+    "key": "five_lessons",
+    "progress": 0,
+    "target": 5,
+    "earned": false
+   },
+   {
+    "key": "first_pass",
+    "progress": 0,
+    "target": 1,
+    "earned": false
+   },
+   {
+    "key": "three_day_streak",
+    "progress": 0,
+    "target": 3,
+    "earned": false
+   },
+   {
+    "key": "first_certificate",
+    "progress": 0,
+    "target": 1,
+    "earned": false
+   }
+  ]
+ }
+}

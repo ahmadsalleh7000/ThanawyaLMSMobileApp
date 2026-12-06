@@ -62,4 +62,38 @@ void main() {
       throwsA(isA<ConfigurationException>()),
     );
   });
+
+  test(
+    'website URL is optional, resolves pages and needs HTTPS outside dev',
+    () {
+      expect(
+        AppConfig.parse(environment: 'development', apiBaseUrl: '').websiteUri,
+        isNull,
+      );
+      expect(
+        AppConfig.parse(
+          environment: 'production',
+          apiBaseUrl: 'https://api.tibyan.example/api',
+          websiteUrl: 'https://tibyan.example',
+        ).websitePage('register').toString(),
+        'https://tibyan.example/register',
+      );
+      for (final url in [
+        'http://tibyan.example',
+        'https://u:p@tibyan.example',
+        'https://tibyan.example/?ref=x',
+        'javascript:alert(1)',
+      ]) {
+        expect(
+          () => AppConfig.parse(
+            environment: 'production',
+            apiBaseUrl: 'https://api.tibyan.example/api',
+            websiteUrl: url,
+          ),
+          throwsA(isA<ConfigurationException>()),
+          reason: url,
+        );
+      }
+    },
+  );
 }

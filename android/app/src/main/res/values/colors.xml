@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#F4F8FF</color>
+    <!-- Website brand blue; tints the status-bar notification icon. -->
+    <color name="notification_accent">#2563EB</color>
+</resources>

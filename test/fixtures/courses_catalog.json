@@ -1,0 +1,81 @@
+{
+ "data": [
+  {
+   "id": "python-1",
+   "title": "بايثون من البداية",
+   "titleEn": "Python from the Beginning",
+   "summary": "ابدأ بأساسيات البرمجة وابنِ مشاريع صغيرة خطوة بخطوة.",
+   "summaryEn": "Master programming foundations through practical Python projects.",
+   "description": "ابدأ بأساسيات البرمجة وابنِ مشاريع صغيرة خطوة بخطوة.",
+   "descriptionEn": "Master programming foundations through practical Python projects.",
+   "imageUrl": null,
+   "category": "Programming",
+   "scope": "academic",
+   "grade": "grade-1",
+   "semester": "semester-1",
+   "unit": null,
+   "trackType": "curriculum-support",
+   "level": "Beginner",
+   "duration": "1h 08m",
+   "price": 0,
+   "isFree": true,
+   "rating": 0,
+   "enrolled": 0,
+   "instructor": "أحمد النجار",
+   "instructorEn": "Ahmed Al-Naggar",
+   "lessons": [
+    {
+     "id": "intro-python",
+     "databaseId": 1,
+     "title": "مقدمة إلى بايثون",
+     "titleEn": "Introduction to Python",
+     "duration": "18m",
+     "durationMinutes": 18,
+     "preview": true,
+     "locked": false,
+     "lockReason": null,
+     "availableFrom": null,
+     "availableUntil": null,
+     "unitId": null,
+     "unitPosition": null,
+     "unitTitle": null,
+     "unitTitleEn": null
+    },
+    {
+     "id": "variables",
+     "databaseId": 2,
+     "title": "المتغيرات وأنواع البيانات",
+     "titleEn": "Variables and data types",
+     "duration": "24m",
+     "durationMinutes": 24,
+     "preview": false,
+     "locked": false,
+     "lockReason": null,
+     "availableFrom": null,
+     "availableUntil": null,
+     "unitId": null,
+     "unitPosition": null,
+     "unitTitle": null,
+     "unitTitleEn": null
+    },
+    {
+     "id": "conditions",
+     "databaseId": 3,
+     "title": "الشروط واتخاذ القرار",
+     "titleEn": "Conditions and decisions",
+     "duration": "26m",
+     "durationMinutes": 26,
+     "preview": false,
+     "locked": false,
+     "lockReason": null,
+     "availableFrom": null,
+     "availableUntil": null,
+     "unitId": null,
+     "unitPosition": null,
+     "unitTitle": null,
+     "unitTitleEn": null
+    }
+   ]
+  }
+ ]
+}

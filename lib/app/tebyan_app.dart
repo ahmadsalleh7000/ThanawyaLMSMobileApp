@@ -7,6 +7,7 @@ import '../core/widgets/app_status_view.dart';
 import '../core/widgets/responsive_content.dart';
 import '../features/settings/domain/app_preferences.dart';
 import '../features/settings/presentation/preferences_controller.dart';
+import 'dependencies.dart';
 import 'router/app_router.dart';
 
 class TebyanApp extends ConsumerWidget {
@@ -15,6 +16,8 @@ class TebyanApp extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final state = ref.watch(preferencesControllerProvider);
+    // After preferences load, so the first registration has the right language.
+    if (state.hasValue) ref.watch(pushSyncProvider);
     final preferences = state.value?.preferences ?? const AppPreferences();
     final locale = switch (preferences.language) {
       AppLanguage.arabic => const Locale('ar'),
@@ -24,6 +27,7 @@ class TebyanApp extends ConsumerWidget {
     final systemLocale = WidgetsBinding.instance.platformDispatcher.locale;
     final arabic = (locale ?? systemLocale).languageCode == 'ar';
     return MaterialApp.router(
+      scaffoldMessengerKey: ref.watch(rootMessengerKeyProvider),
       debugShowCheckedModeBanner: false,
       onGenerateTitle: (context) => AppLocalizations.of(context).appName,
       localizationsDelegates: AppLocalizations.localizationsDelegates,

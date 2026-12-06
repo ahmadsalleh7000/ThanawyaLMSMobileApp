@@ -21,24 +21,43 @@ abstract final class AppTheme {
           onSurface: dark ? AppColors.darkText : AppColors.ink,
           error: dark ? AppColors.darkError : AppColors.error,
         );
-    final base = ThemeData(useMaterial3: true, colorScheme: scheme);
-    final textTheme = base.textTheme.apply(
-      bodyColor: scheme.onSurface,
-      displayColor: scheme.onSurface,
+    final background = dark ? AppColors.darkBackground : AppColors.paper;
+    final base = ThemeData(
+      useMaterial3: true,
+      colorScheme: scheme,
+      fontFamily: 'Cairo',
     );
     final lineHeight = arabic
         ? AppDimensions.arabicLineHeight
         : AppDimensions.latinLineHeight;
+    final text = base.textTheme.apply(
+      bodyColor: scheme.onSurface,
+      displayColor: scheme.onSurface,
+    );
+    final rounded = RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(AppDimensions.radius),
+    );
+    const buttonSize = Size(
+      AppDimensions.controlHeight,
+      AppDimensions.controlHeight,
+    );
     return base.copyWith(
-      scaffoldBackgroundColor: dark
-          ? AppColors.darkBackground
-          : AppColors.paper,
-      textTheme: textTheme.copyWith(
-        bodyLarge: textTheme.bodyLarge?.copyWith(height: lineHeight),
-        bodyMedium: textTheme.bodyMedium?.copyWith(height: lineHeight),
+      scaffoldBackgroundColor: background,
+      extensions: [dark ? AppPalette.dark : AppPalette.light],
+      textTheme: text.copyWith(
+        headlineMedium: text.headlineMedium?.copyWith(
+          fontWeight: FontWeight.w800,
+        ),
+        headlineSmall: text.headlineSmall?.copyWith(
+          fontWeight: FontWeight.w800,
+        ),
+        titleLarge: text.titleLarge?.copyWith(fontWeight: FontWeight.w700),
+        titleMedium: text.titleMedium?.copyWith(fontWeight: FontWeight.w700),
+        bodyLarge: text.bodyLarge?.copyWith(height: lineHeight),
+        bodyMedium: text.bodyMedium?.copyWith(height: lineHeight),
       ),
       appBarTheme: AppBarTheme(
-        backgroundColor: dark ? AppColors.darkBackground : AppColors.paper,
+        backgroundColor: background,
         foregroundColor: scheme.onSurface,
         centerTitle: false,
         elevation: 0,
@@ -47,6 +66,8 @@ abstract final class AppTheme {
       cardTheme: CardThemeData(
         elevation: 0,
         margin: EdgeInsets.zero,
+        color: scheme.surface,
+        clipBehavior: Clip.antiAlias,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(AppDimensions.radius),
           side: BorderSide(color: scheme.outlineVariant),
@@ -54,18 +75,54 @@ abstract final class AppTheme {
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(
-          minimumSize: const Size(0, AppDimensions.controlHeight),
+          minimumSize: buttonSize,
           padding: const EdgeInsets.symmetric(
             horizontal: AppSpacing.lg,
             vertical: AppSpacing.md,
           ),
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(AppDimensions.radius),
-          ),
+          shape: rounded,
         ),
       ),
-      inputDecorationTheme: const InputDecorationTheme(
-        border: OutlineInputBorder(),
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          minimumSize: buttonSize,
+          shape: rounded,
+        ),
+      ),
+      textButtonTheme: TextButtonThemeData(
+        style: TextButton.styleFrom(minimumSize: buttonSize),
+      ),
+      inputDecorationTheme: InputDecorationTheme(
+        filled: true,
+        fillColor: dark ? AppColors.darkBackground : AppColors.paper,
+        border: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(AppDimensions.radius),
+        ),
+        enabledBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(AppDimensions.radius),
+          borderSide: BorderSide(color: scheme.outlineVariant),
+        ),
+      ),
+      chipTheme: base.chipTheme.copyWith(
+        shape: const StadiumBorder(),
+        side: BorderSide(color: scheme.outlineVariant),
+      ),
+      navigationBarTheme: NavigationBarThemeData(
+        backgroundColor: scheme.surface,
+        indicatorColor: scheme.primary.withValues(alpha: 0.14),
+        labelBehavior: NavigationDestinationLabelBehavior.alwaysShow,
+      ),
+      navigationRailTheme: NavigationRailThemeData(
+        backgroundColor: scheme.surface,
+        indicatorColor: scheme.primary.withValues(alpha: 0.14),
+        labelType: NavigationRailLabelType.all,
+      ),
+      snackBarTheme: const SnackBarThemeData(
+        behavior: SnackBarBehavior.floating,
+      ),
+      progressIndicatorTheme: ProgressIndicatorThemeData(
+        color: scheme.primary,
+        linearTrackColor: scheme.primary.withValues(alpha: 0.12),
       ),
     );
   }

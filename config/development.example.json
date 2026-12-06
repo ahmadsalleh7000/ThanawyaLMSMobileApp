@@ -1,4 +1,11 @@
 {
+  "APP_VERSION": "1.0.0",
   "APP_ENV": "development",
-  "API_BASE_URL": ""
+  "API_BASE_URL": "http://10.0.2.2:8000/api",
+  "WEBSITE_URL": "http://10.0.2.2:5173",
+  "FIREBASE_API_KEY": "",
+  "FIREBASE_PROJECT_ID": "",
+  "FIREBASE_MESSAGING_SENDER_ID": "",
+  "FIREBASE_ANDROID_APP_ID": "",
+  "FIREBASE_IOS_APP_ID": ""
 }

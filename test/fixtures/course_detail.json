@@ -1,0 +1,517 @@
+{
+ "data": {
+  "id": "python-1",
+  "title": "بايثون من البداية",
+  "titleEn": "Python from the Beginning",
+  "summary": "ابدأ بأساسيات البرمجة وابنِ مشاريع صغيرة خطوة بخطوة.",
+  "summaryEn": "Master programming foundations through practical Python projects.",
+  "description": "ابدأ بأساسيات البرمجة وابنِ مشاريع صغيرة خطوة بخطوة.",
+  "descriptionEn": "Master programming foundations through practical Python projects.",
+  "imageUrl": null,
+  "category": "Programming",
+  "scope": "academic",
+  "grade": "grade-1",
+  "semester": "semester-1",
+  "unit": null,
+  "trackType": "curriculum-support",
+  "level": "Beginner",
+  "duration": "1h 08m",
+  "price": 0,
+  "isFree": true,
+  "rating": 0,
+  "enrolled": 0,
+  "instructor": "أحمد النجار",
+  "instructorEn": "Ahmed Al-Naggar",
+  "lessons": [
+   {
+    "id": "intro-python",
+    "databaseId": 1,
+    "title": "مقدمة إلى بايثون",
+    "titleEn": "Introduction to Python",
+    "duration": "18m",
+    "durationMinutes": 18,
+    "preview": true,
+    "locked": false,
+    "lockReason": null,
+    "availableFrom": null,
+    "availableUntil": null,
+    "unitId": null,
+    "unitPosition": null,
+    "unitTitle": null,
+    "unitTitleEn": null,
+    "videoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+    "assignments": [],
+    "contentPdf": {
+     "enabled": true,
+     "mediaId": 1,
+     "url": null,
+     "title": "ملف الدرس",
+     "description": null
+    },
+    "sections": [
+     {
+      "id": 1,
+      "type": "introduction",
+      "title": "مقدمة",
+      "content": {
+       "text": "في درس «مقدمة إلى بايثون» نتعرف على الفكرة الأساسية خطوة بخطوة، ثم نطبقها في مثال قصير.",
+       "items": []
+      },
+      "settings": {
+       "show_on_web": true,
+       "show_in_workbook": true,
+       "show_in_teacher_edition": false,
+       "avoid_page_break_inside": true,
+       "page_break_before": false,
+       "page_break_after": false
+      },
+      "anchor": "lesson-section-1-mkdm"
+     },
+     {
+      "id": 2,
+      "type": "explanation",
+      "title": "الشرح",
+      "content": {
+       "text": "نبدأ بالمفهوم، ثم نرى كيف يُكتب في بايثون، وأخيراً نجربه بأنفسنا.",
+       "items": [
+        "اقرأ الفكرة بهدوء",
+        "شاهد الفيديو",
+        "جرّب المثال وغيّر القيم"
+       ]
+      },
+      "settings": {
+       "show_on_web": true,
+       "show_in_workbook": true,
+       "show_in_teacher_edition": false,
+       "avoid_page_break_inside": true,
+       "page_break_before": false,
+       "page_break_after": false
+      },
+      "anchor": "lesson-section-2-alshrh"
+     },
+     {
+      "id": 3,
+      "type": "code",
+      "title": "مثال عملي",
+      "content": {
+       "text": "",
+       "items": [],
+       "code_example": {
+        "problem": "اطبع رسالة ترحيب باسم الطالب.",
+        "code": "name = \"Ahmed\"\nprint(\"Hello, \" + name)",
+        "explanation": "نخزن الاسم في متغير، ثم ندمجه مع النص داخل print.",
+        "expected_output": "Hello, Ahmed"
+       }
+      },
+      "settings": {
+       "show_on_web": true,
+       "show_in_workbook": true,
+       "show_in_teacher_edition": false,
+       "avoid_page_break_inside": true,
+       "page_break_before": false,
+       "page_break_after": false
+      },
+      "anchor": "lesson-section-3-mthal-aamly"
+     },
+     {
+      "id": 4,
+      "type": "important_note",
+      "title": "ملاحظة مهمة",
+      "content": {
+       "text": "بايثون تفرّق بين الحروف الكبيرة والصغيرة: Name و name متغيران مختلفان.",
+       "items": []
+      },
+      "settings": {
+       "show_on_web": true,
+       "show_in_workbook": true,
+       "show_in_teacher_edition": false,
+       "avoid_page_break_inside": true,
+       "page_break_before": false,
+       "page_break_after": false
+      },
+      "anchor": "lesson-section-4-mlahth-mhm"
+     },
+     {
+      "id": 5,
+      "type": "summary",
+      "title": "الخلاصة",
+      "content": {
+       "text": "راجع الفكرة، ثم افتح ملف الدرس واحتفظ بملخصه للمذاكرة.",
+       "items": []
+      },
+      "settings": {
+       "show_on_web": true,
+       "show_in_workbook": true,
+       "show_in_teacher_edition": false,
+       "avoid_page_break_inside": true,
+       "page_break_before": false,
+       "page_break_after": false
+      },
+      "anchor": "lesson-section-5-alkhlas"
+     }
+    ],
+    "objectives": null,
+    "keyPoints": null,
+    "summary": null,
+    "completionRules": [],
+    "learningState": {
+     "contentOpened": false,
+     "videoConfirmed": false,
+     "practicePassed": false,
+     "playbackSeconds": 0
+    },
+    "trainings": [],
+    "media": [
+     {
+      "id": 1,
+      "kind": "lesson_pdf",
+      "name": "ملف الدرس.pdf",
+      "mimeType": "application/pdf",
+      "size": 601,
+      "offlineAllowed": false,
+      "url": null
+     },
+     {
+      "id": 2,
+      "kind": "resource",
+      "name": "ملخص الدرس.pdf",
+      "mimeType": "application/pdf",
+      "size": 604,
+      "offlineAllowed": true,
+      "url": "http://127.0.0.1:8003/api/media/2/offline"
+     }
+    ],
+    "transcript": null,
+    "transcriptEn": null,
+    "captionsLanguage": "en",
+    "captions": []
+   },
+   {
+    "id": "variables",
+    "databaseId": 2,
+    "title": "المتغيرات وأنواع البيانات",
+    "titleEn": "Variables and data types",
+    "duration": "24m",
+    "durationMinutes": 24,
+    "preview": false,
+    "locked": false,
+    "lockReason": null,
+    "availableFrom": null,
+    "availableUntil": null,
+    "unitId": null,
+    "unitPosition": null,
+    "unitTitle": null,
+    "unitTitleEn": null,
+    "videoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+    "assignments": [],
+    "contentPdf": {
+     "enabled": true,
+     "mediaId": 3,
+     "url": null,
+     "title": "ملف الدرس",
+     "description": null
+    },
+    "sections": [
+     {
+      "id": 6,
+      "type": "introduction",
+      "title": "مقدمة",
+      "content": {
+       "text": "في درس «المتغيرات وأنواع البيانات» نتعرف على الفكرة الأساسية خطوة بخطوة، ثم نطبقها في مثال قصير.",
+       "items": []
+      },
+      "settings": {
+       "show_on_web": true,
+       "show_in_workbook": true,
+       "show_in_teacher_edition": false,
+       "avoid_page_break_inside": true,
+       "page_break_before": false,
+       "page_break_after": false
+      },
+      "anchor": "lesson-section-6-mkdm"
+     },
+     {
+      "id": 7,
+      "type": "explanation",
+      "title": "الشرح",
+      "content": {
+       "text": "نبدأ بالمفهوم، ثم نرى كيف يُكتب في بايثون، وأخيراً نجربه بأنفسنا.",
+       "items": [
+        "اقرأ الفكرة بهدوء",
+        "شاهد الفيديو",
+        "جرّب المثال وغيّر القيم"
+       ]
+      },
+      "settings": {
+       "show_on_web": true,
+       "show_in_workbook": true,
+       "show_in_teacher_edition": false,
+       "avoid_page_break_inside": true,
+       "page_break_before": false,
+       "page_break_after": false
+      },
+      "anchor": "lesson-section-7-alshrh"
+     },
+     {
+      "id": 8,
+      "type": "code",
+      "title": "مثال عملي",
+      "content": {
+       "text": "",
+       "items": [],
+       "code_example": {
+        "problem": "اطبع رسالة ترحيب باسم الطالب.",
+        "code": "name = \"Ahmed\"\nprint(\"Hello, \" + name)",
+        "explanation": "نخزن الاسم في متغير، ثم ندمجه مع النص داخل print.",
+        "expected_output": "Hello, Ahmed"
+       }
+      },
+      "settings": {
+       "show_on_web": true,
+       "show_in_workbook": true,
+       "show_in_teacher_edition": false,
+       "avoid_page_break_inside": true,
+       "page_break_before": false,
+       "page_break_after": false
+      },
+      "anchor": "lesson-section-8-mthal-aamly"
+     },
+     {
+      "id": 9,
+      "type": "important_note",
+      "title": "ملاحظة مهمة",
+      "content": {
+       "text": "بايثون تفرّق بين الحروف الكبيرة والصغيرة: Name و name متغيران مختلفان.",
+       "items": []
+      },
+      "settings": {
+       "show_on_web": true,
+       "show_in_workbook": true,
+       "show_in_teacher_edition": false,
+       "avoid_page_break_inside": true,
+       "page_break_before": false,
+       "page_break_after": false
+      },
+      "anchor": "lesson-section-9-mlahth-mhm"
+     },
+     {
+      "id": 10,
+      "type": "summary",
+      "title": "الخلاصة",
+      "content": {
+       "text": "راجع الفكرة، ثم افتح ملف الدرس واحتفظ بملخصه للمذاكرة.",
+       "items": []
+      },
+      "settings": {
+       "show_on_web": true,
+       "show_in_workbook": true,
+       "show_in_teacher_edition": false,
+       "avoid_page_break_inside": true,
+       "page_break_before": false,
+       "page_break_after": false
+      },
+      "anchor": "lesson-section-10-alkhlas"
+     }
+    ],
+    "objectives": null,
+    "keyPoints": null,
+    "summary": null,
+    "completionRules": [],
+    "learningState": {
+     "contentOpened": false,
+     "videoConfirmed": false,
+     "practicePassed": false,
+     "playbackSeconds": 0
+    },
+    "trainings": [],
+    "media": [
+     {
+      "id": 3,
+      "kind": "lesson_pdf",
+      "name": "ملف الدرس.pdf",
+      "mimeType": "application/pdf",
+      "size": 601,
+      "offlineAllowed": false,
+      "url": null
+     },
+     {
+      "id": 4,
+      "kind": "resource",
+      "name": "ملخص الدرس.pdf",
+      "mimeType": "application/pdf",
+      "size": 604,
+      "offlineAllowed": false,
+      "url": null
+     }
+    ],
+    "transcript": null,
+    "transcriptEn": null,
+    "captionsLanguage": "en",
+    "captions": []
+   },
+   {
+    "id": "conditions",
+    "databaseId": 3,
+    "title": "الشروط واتخاذ القرار",
+    "titleEn": "Conditions and decisions",
+    "duration": "26m",
+    "durationMinutes": 26,
+    "preview": false,
+    "locked": false,
+    "lockReason": null,
+    "availableFrom": null,
+    "availableUntil": null,
+    "unitId": null,
+    "unitPosition": null,
+    "unitTitle": null,
+    "unitTitleEn": null,
+    "videoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+    "assignments": [],
+    "contentPdf": {
+     "enabled": true,
+     "mediaId": 5,
+     "url": null,
+     "title": "ملف الدرس",
+     "description": null
+    },
+    "sections": [
+     {
+      "id": 11,
+      "type": "introduction",
+      "title": "مقدمة",
+      "content": {
+       "text": "في درس «الشروط واتخاذ القرار» نتعرف على الفكرة الأساسية خطوة بخطوة، ثم نطبقها في مثال قصير.",
+       "items": []
+      },
+      "settings": {
+       "show_on_web": true,
+       "show_in_workbook": true,
+       "show_in_teacher_edition": false,
+       "avoid_page_break_inside": true,
+       "page_break_before": false,
+       "page_break_after": false
+      },
+      "anchor": "lesson-section-11-mkdm"
+     },
+     {
+      "id": 12,
+      "type": "explanation",
+      "title": "الشرح",
+      "content": {
+       "text": "نبدأ بالمفهوم، ثم نرى كيف يُكتب في بايثون، وأخيراً نجربه بأنفسنا.",
+       "items": [
+        "اقرأ الفكرة بهدوء",
+        "شاهد الفيديو",
+        "جرّب المثال وغيّر القيم"
+       ]
+      },
+      "settings": {
+       "show_on_web": true,
+       "show_in_workbook": true,
+       "show_in_teacher_edition": false,
+       "avoid_page_break_inside": true,
+       "page_break_before": false,
+       "page_break_after": false
+      },
+      "anchor": "lesson-section-12-alshrh"
+     },
+     {
+      "id": 13,
+      "type": "code",
+      "title": "مثال عملي",
+      "content": {
+       "text": "",
+       "items": [],
+       "code_example": {
+        "problem": "اطبع رسالة ترحيب باسم الطالب.",
+        "code": "name = \"Ahmed\"\nprint(\"Hello, \" + name)",
+        "explanation": "نخزن الاسم في متغير، ثم ندمجه مع النص داخل print.",
+        "expected_output": "Hello, Ahmed"
+       }
+      },
+      "settings": {
+       "show_on_web": true,
+       "show_in_workbook": true,
+       "show_in_teacher_edition": false,
+       "avoid_page_break_inside": true,
+       "page_break_before": false,
+       "page_break_after": false
+      },
+      "anchor": "lesson-section-13-mthal-aamly"
+     },
+     {
+      "id": 14,
+      "type": "important_note",
+      "title": "ملاحظة مهمة",
+      "content": {
+       "text": "بايثون تفرّق بين الحروف الكبيرة والصغيرة: Name و name متغيران مختلفان.",
+       "items": []
+      },
+      "settings": {
+       "show_on_web": true,
+       "show_in_workbook": true,
+       "show_in_teacher_edition": false,
+       "avoid_page_break_inside": true,
+       "page_break_before": false,
+       "page_break_after": false
+      },
+      "anchor": "lesson-section-14-mlahth-mhm"
+     },
+     {
+      "id": 15,
+      "type": "summary",
+      "title": "الخلاصة",
+      "content": {
+       "text": "راجع الفكرة، ثم افتح ملف الدرس واحتفظ بملخصه للمذاكرة.",
+       "items": []
+      },
+      "settings": {
+       "show_on_web": true,
+       "show_in_workbook": true,
+       "show_in_teacher_edition": false,
+       "avoid_page_break_inside": true,
+       "page_break_before": false,
+       "page_break_after": false
+      },
+      "anchor": "lesson-section-15-alkhlas"
+     }
+    ],
+    "objectives": null,
+    "keyPoints": null,
+    "summary": null,
+    "completionRules": [],
+    "learningState": {
+     "contentOpened": false,
+     "videoConfirmed": false,
+     "practicePassed": false,
+     "playbackSeconds": 0
+    },
+    "trainings": [],
+    "media": [
+     {
+      "id": 5,
+      "kind": "lesson_pdf",
+      "name": "ملف الدرس.pdf",
+      "mimeType": "application/pdf",
+      "size": 601,
+      "offlineAllowed": false,
+      "url": null
+     },
+     {
+      "id": 6,
+      "kind": "resource",
+      "name": "ملخص الدرس.pdf",
+      "mimeType": "application/pdf",
+      "size": 604,
+      "offlineAllowed": false,
+      "url": null
+     }
+    ],
+    "transcript": null,
+    "transcriptEn": null,
+    "captionsLanguage": "en",
+    "captions": []
+   }
+  ]
+ }
+}
